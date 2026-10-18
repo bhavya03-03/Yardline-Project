@@ -1,0 +1,38 @@
+# Local editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Credentials and machine-specific configuration
+.env*
+!**/.env.example
+*.jks
+*.keystore
+key.properties
+local.properties
+
+# Web dependencies, generated output, local state, and deployment credentials
+node_modules/
+.next/
+.next-e2e/
+.netlify/
+data/
+output/
+test-results/
+playwright-report/
+.playwright-cli/
+*.tsbuildinfo
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+
+# Flutter generated output and distribution assets
+.dart_tool/
+.flutter-plugins-dependencies
+build/
+coverage/
+*.apk
+*.aab
+*.log
