@@ -8,6 +8,14 @@ Yardline connects workers in the container yard with the people managing it from
 - **[Download the Android APK](https://github.com/bhavya03-03/Yardline-App/releases/download/mobile-debug-v1.0.0/Yardline.apk)**
 - [Website repository](https://github.com/bhavya03-03/Yardline) and [mobile repository](https://github.com/bhavya03-03/Yardline-App)
 
+## Team & Contributors
+
+| Original co-creator | Area of responsibility |
+| --- | --- |
+| [Daksh Dagar](https://github.com/saitachi5198) | Technical Development & System Architecture |
+| [Bhavya Gupta](https://github.com/bhavya03-03) | Frontend Development & UI/UX Design |
+| [Aanchal](https://github.com/zelenskyyy) | Business Model & Product Strategy |
+
 ## Why a website and an app?
 
 | | Flutter worker app | Web dashboard |
